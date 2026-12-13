@@ -1,0 +1,19 @@
+# JavaScript dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local environment files (keep examples)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Operating system files
+.DS_Store
+Thumbs.db
